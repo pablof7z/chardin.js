@@ -30,6 +30,6 @@
   },
   "devDependencies": {
     "node-sass": "9.0.0",
-    "terser": "4.8.1"
+    "terser": "4.8.2"
   }
 }
